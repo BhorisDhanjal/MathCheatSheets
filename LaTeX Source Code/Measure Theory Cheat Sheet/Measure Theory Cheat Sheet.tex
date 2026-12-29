@@ -142,7 +142,7 @@
 			\begin{itemize}
 				\item If $ f_n:X \to [-\infty, \infty] $ is measurable for all $ n \in \N $ then $ \sup$, $\inf$, $\limsup$, $\liminf $ of $ f_n $ are also measurable.
 				\item The limit of every pointwise convergent sequence of measurable functions is measurable.
-				\item If $ f $ is measurable then so is $ f^+=\max\{f,0\}$ and $, f^{-1}=-\min\{f,0\}$
+				\item If $ f $ is measurable then so is $ f^+=\max\{f,0\}$ and $, f^-=-\min\{f,0\}$
 			\end{itemize}
 		\end{minipage}
 	};
@@ -251,7 +251,7 @@
 		\begin{minipage}{0.3\textwidth}
 			\begin{itemize}
 				\item Applying MCT to sequence of partial sums of a convergent series $ f(x)=\sum_{n=1}^\infty f_n(x) $ where $ f_n:X \to [0,\infty] $ measurable for all $ n $ we get, \[ \int_X f \,d \mu = \sum_{n=1}^\infty \int_X f_n \,d \mu \]
-				\item If $ f:X\to[0,\infty] $ is measurable with $ \sigma- $algebra $ F $ of $ X $ and $ \phi(E)=\int_E f \,d \mu $ for $ E \subset F$ then, $ \phi  $ is a measure on $ F $ and \[ \int_X g \,d \phi = \int_X gf \,d \mu \] for every measurable $ g:X \to [0,\infty]$.
+				\item If $ f:X\to[0,\infty] $ is measurable with $ \sigma- $algebra $ F $ of $ X $ and $ \phi(E)=\int_E f \,d \mu $ for $ E \in F$ then, $ \phi  $ is a measure on $ F $ and \[ \int_X g \,d \phi = \int_X gf \,d \mu \] for every measurable $ g:X \to [0,\infty]$.
 			\end{itemize}
 		\end{minipage}
 	};
@@ -274,7 +274,7 @@
 \begin{tikzpicture}
 	\node [mybox] (box){%
 		\begin{minipage}{0.3\textwidth}
-			If $ \{f_n\} $ us a sequence of complex measurable functions on $ X $ with $ \lim_{n\to \infty} f_n(x)=f(x) $ pointwise. If there exists a function $ g \in L^1(\mu) $ such that $ |f_n(x)| \leq g(x) $ for all $ n \in N$ and $ x \in X $ then $ f\in L^(1)(\mu) $ and \[ \lim_{n\to \infty} \int_X f \,d \mu=\int_X \lim_{n \to \infty} f_n(x) \,d \mu \]
+			If $ \{f_n\} $ us a sequence of complex measurable functions on $ X $ with $ \lim_{n\to \infty} f_n(x)=f(x) $ pointwise. If there exists a function $ g \in L^1(\mu) $ such that $ |f_n(x)| \leq g(x) $ for all $ n \in \N$ and $ x \in X $ then $ f\in L^{1}(\mu) $ and \[ \lim_{n\to \infty} \int_X f \,d \mu=\int_X \lim_{n \to \infty} f_n(x) \,d \mu \]
 		\end{minipage}
 	};
 %------------ Dominated convergence theorem Header ---------------------
@@ -310,7 +310,7 @@
 		\begin{minipage}{0.3\textwidth}
 			A topological space $ X $ is called locally compact if every point $ x \in X $ has a compact neighbourhood.
 			
-			\textbf{Uryshon's lemma: }If $ X $ is a locally compact Hausdorff space. Let $ K \subseteq X $ is compact and $ U $ open s.t. $ K \subseteq U \subset X $, there exists $ f\in C_c(X) $ with $ 0\leq f \leq 1 $ such that $f_K \equiv 1$ and $ f\equiv 0 $ otherwise.
+			\textbf{Uryshon's lemma: }If $ X $ is a locally compact Hausdorff space. Let $ K \subseteq X $ be compact and $ U $ open s.t. $ K \subseteq U \subset X $, there exists $ f\in C_c(X) $ with $ 0\leq f \leq 1 $ such that $f_K \equiv 1$ and $ f\equiv 0 $ otherwise.
 		\end{minipage}
 	};
 	%------------ Locally compact Hausdorff spaces Header ---------------------
@@ -333,13 +333,13 @@
 \begin{tikzpicture}
 	\node [mybox] (box){%
 		\begin{minipage}{0.3\textwidth}
-			Let $ X $ is a locally compact Hausdorff space and $ T $ is a positive linear functional on $ C_c(X) $. Then there exists a $ \sigma- $algebra $ F $ of $ X $ which contains all Borel sets in $ X $ and there exists a unique positive measure $ \mu  $ on $ F $ such that for every $ f\in C_c(X) $\[ Tf=\int_X f \,d\mu \]
+			Let $ X $ be a locally compact Hausdorff space and $ T $ be a positive linear functional on $ C_c(X) $. Then there exists a $ \sigma- $algebra $ F $ of $ X $ which contains all Borel sets in $ X $ and there exists a unique positive measure $ \mu  $ on $ F $ such that for every $ f\in C_c(X) $\[ Tf=\int_X f \,d\mu \]
 			additionally the following properties hold,
 			\begin{enumerate}
 			
 				\item $ \mu(K)<\infty  $ for every compact $ K\subset X $
 				\item $ \mu(E)=\inf\{\mu(V): E\subset V, V \text{open} \} $ for all $ E \in F $.
-				\item $ \mu(E)=\sup\{\mu(K): K \subset E, K \text{compact} \} $ holds for every open set $ E \subset F $ with $ \mu(E)<\infty $
+				\item $ \mu(E)=\sup\{\mu(K): K \subset E, K \text{compact} \} $ holds for every open set $ E \in F $ with $ \mu(E)<\infty $
 				\item If $ E \in F $, $ A\subset E $ and $ \mu(E)=0 $ then $ A \in F $.
 			\end{enumerate}
 		\end{minipage}
@@ -454,7 +454,7 @@
 \begin{tikzpicture}
 	\node [mybox] (box){%
 		\begin{minipage}{0.3\textwidth}
-			$ A \subseteq \R  $ is Lebesgue measurable iff $ \mu^*(B) = \mu^*(B \bigcap A)+\mu^*(B\setminus A)$  for all $ B \in \R  $.
+			$ A \subseteq \R  $ is Lebesgue measurable iff $ \mu^*(B) = \mu^*(B \bigcap A)+\mu^*(B\setminus A)$  for all $ B \subseteq \R  $.
 		\end{minipage}
 	};
 %------------ Carathéodory's criterion Header ---------------------
@@ -493,7 +493,7 @@
 \begin{tikzpicture}
 	\node [mybox] (box){%
 		\begin{minipage}{0.3\textwidth}
-			Consider $ \mu_1 $ a measure defined on $ \sigma- $algebra $ F_1 $ of $ X_1 $ and $ \mu_2 $ measure defined on $ \sigma$-algebra $ F_2 $ of $ X_2 .$ Then the product measure $ \tilde{\mu}=\mu_1 \times \mu_2  $ is the Carathéodory extension of the premeasure $  \mu (A \times B)= \mu(A) \cdot \mu(B) $.
+			Consider $ \mu_1 $ a measure defined on $ \sigma- $algebra $ F_1 $ of $ X_1 $ and $ \mu_2 $ measure defined on $ \sigma$-algebra $ F_2 $ of $ X_2 .$ Then the product measure $ \tilde{\mu}=\mu_1 \times \mu_2  $ is the Carathéodory extension of the premeasure $  \mu (A \times B)= \mu_1(A) \cdot \mu_2(B) $.
 			
 			\begin{itemize}
 				\item Note that the product $ \sigma- $algebra is the generated $ \sigma- $algebra of $ F_1 \times F_2 $ as the ordinary Cartesian product is only a semi ring.
@@ -542,7 +542,7 @@
 \begin{tikzpicture}
 	\node [mybox] (box){%
 		\begin{minipage}{0.3\textwidth}
-			Let $ \mu  $ is a positive measure on a $ \sigma- $algebra $ F $ in a set $ X $ such that $ \mu(X)=1  $. If $ f $ is a real function in $ L^1(\mu) ,$ if $ a<f(x)<b $ for all $ x\in X $ and if $ \varphi $ convex on (a,b), then \[ \varphi \left(\int_X f \, d\mu \leq \int_X (\varphi \circ f ) \, d\mu\right) \]
+			Let $ \mu  $ be a positive measure on a $ \sigma- $algebra $ F $ in a set $ X $ such that $ \mu(X)=1  $. If $ f $ is a real function in $ L^1(\mu) ,$ if $ a<f(x)<b $ for all $ x\in X $ and if $ \varphi $ convex on (a,b), then \[ \varphi \left(\int_X f \, d\mu\right) \leq \int_X (\varphi \circ f ) \, d\mu \]
 		\end{minipage}
 	};
 %------------ Jensen's inequality Header ---------------------
@@ -566,8 +566,8 @@
 \begin{tikzpicture}
 	\node [mybox] (box){%
 		\begin{minipage}{0.3\textwidth}
-			Let $ p,q \in \R $ s.t. $ \frac{1}{p} + \frac{1}{q}=1, 1 \leq p \leq \infty $, and measure $ \mu $ on $ X $. If $ f,g:X \to [0,\infty ]$ measurable then,
-			\[ \left( \int_X (f+g)^p \, d\mu \right)^{\frac{1}{p}}\leq \left( \int_X f^p \, d\mu \right)^{\frac{1}{p}} \left(\int_X g^q \, d\mu \right)^{\frac{1}{q}}\]
+			Let $ p \in \R $ s.t. $ 1 \leq p \leq \infty $, and measure $ \mu $ on $ X $. If $ f,g:X \to [0,\infty ]$ measurable then,
+			\[ \left( \int_X (f+g)^p \, d\mu \right)^{\frac{1}{p}}\leq \left( \int_X f^p \, d\mu \right)^{\frac{1}{p}} + \left(\int_X g^p \, d\mu \right)^{\frac{1}{p}}\]
 		\end{minipage}
 	};
 %------------ Minkowski's inequality Header ---------------------
@@ -617,11 +617,11 @@
 \begin{tikzpicture}
 	\node [mybox] (box){%
 		\begin{minipage}{0.3\textwidth}
-			An arbitrary measure $ \lambda  $ is \textbf{absolutely continuous} with respect to a positive measure $ \mu  $, denoted as $ \lambda 	\ll \mu $ if $ \lambda(E)=0 $ for every measurable $ E $ for which $ \mu(E)=E $. 
+			An arbitrary measure $ \lambda  $ is \textbf{absolutely continuous} with respect to a positive measure $ \mu  $, denoted as $ \lambda 	\ll \mu $ if $ \lambda(E)=0 $ for every measurable $ E $ for which $ \mu(E)=0 $. 
 			
 			$ \lambda $ is said to be \textbf{concentrated} on measurable set $ A $ if $ \lambda(A)=\lambda\left(A\bigcap E \right) $ for every measurable set $ E $.
 			
-			For two measures $ \lambda_1, \lambda_2  $ if there exist disjoint measurable sets $ A,B $ such that $ \lambda_1 $ concentrated on $ A$ and $ \lambda_2 $ concentrated on $ B $ ten we say the measures are \textbf{mutually singular}, i.e. $ \lambda_1 \bot \lambda_2 $.
+			For two measures $ \lambda_1, \lambda_2  $ if there exist disjoint measurable sets $ A,B $ such that $ \lambda_1 $ concentrated on $ A$ and $ \lambda_2 $ concentrated on $ B $ then we say the measures are \textbf{mutually singular}, i.e. $ \lambda_1 \bot \lambda_2 $.
 		\end{minipage}
 	};
 %------------ Absolutely continuity  Header ---------------------
@@ -651,7 +651,7 @@
 		\begin{minipage}{0.3\textwidth}
 			\begin{itemize}
 				\item Alternate statement for absolute continuity: If for every $ \varepsilon>0 $ there exists a $ \delta>0 $ such that $ \mu(E)<\delta \implies |\lambda(E)|< \varepsilon $ for every measurable $ E $, then $ \lambda \ll \mu $.
-				\item Polar decomposition of $ \lambda: $ For complex measure $ \lambda  $ there exists a measurable function $ h $ such that $ |h(x)|=1 $ for all $ x \in X  $ such that $ d \mu= h d |\mu| $
+				\item Polar decomposition of $ \lambda: $ For complex measure $ \lambda  $ there exists a measurable function $ h $ such that $ |h(x)|=1 $ for all $ x \in X  $ such that $ d \lambda= h d |\lambda| $
 				\item Hahn decomposition theorem: For real measure $ \mu $ on $ \sigma-$ algebra in set $ X $ then there exists sets $ A, B $ in $ F $ such that $ A \bigcup B = X, A \bigcap B = \emptyset $ and $ \mu^+(E)= \mu(A \cap E), \mu^-(E)=-\mu(B\cap E) $ for measurable $ E $.
 			\end{itemize}
 			
